@@ -1,0 +1,6 @@
+{
+  "name": "Florida Man Voice Narrator & News Radio",
+  "description": "An AI voice narrator that reviews daily news headlines in a quintessential Florida Man personality and regional slang, complete with crazy arrest stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
